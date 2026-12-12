@@ -247,7 +247,7 @@
   function applyPortrait(p) {
     el.portrait.classList.remove('dimmed');
     if (!p) { el.portrait.classList.remove('show'); el.portrait.src = ''; return; }
-    el.portrait.src = `assets/ren_${p}.png`;
+    el.portrait.src = `assets/ren_${p}.webp`;
     el.portrait.classList.add('show');
   }
 

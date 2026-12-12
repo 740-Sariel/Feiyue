@@ -1,5 +1,3 @@
-# README
-
 # 绯月契约 · CRIMSON MOON CONTRACT
 
 一款面向女性玩家的**单机乙女向网页游戏**，宿命 / 轮回 / 重力系题材。玩家扮演第七十七代「星巫女」，在被血月诅咒的城镇「晦夜」中，与被诅咒的守夜人**夜见涟**展开一段跨越千年的爱恨纠葛。
@@ -12,7 +10,7 @@
 
 - **精美原创美术**：男主三种表情立绘（冷漠 / 温柔 / 偏执）、两张氛围场景背景（通过 CSS 滤镜衍生出废墟、神殿、深渊、梦境等多种场景）
 - **长篇剧情**：序章 + 6 章正文 + 3 类结局，共 120+ 剧情节点，14 个关键抉择
-- **好感度系统**：初心 / 慕心 / 恋心三条数值条（上限 100），三项均 ≥ 80 且死兆 \< 4 即可攻略成功
+- **好感度系统**：初心 / 慕心 / 恋心三条数值条（上限 100），三项均 ≥ 80 且死兆 < 4 即可攻略成功
 - **多结局**：
   - `TRUE END · 绯月之下`（攻略成功）
   - `BAD END · 未尽的轮回`（数值不足）
@@ -36,13 +34,14 @@ fated-bonds/
 ├── js/
 │   ├── story.js        # 剧情数据（场景 / 选项 / 数值 / 结局）
 │   └── game.js         # 游戏引擎（流程 / 数值 / 存档 / 音效 / 设置）
-├── assets/             # 美术素材（PNG）
-│   ├── bg_ruins.png       # 废墟 / 深渊 / 梦境（滤镜复用）
-│   ├── bg_temple.png      # 神殿 / 禁书库
-│   ├── bg_street2.png     # 城下町街道
-│   ├── ren_base.png       # 男主·冷漠
-│   ├── ren_smile.png      # 男主·温柔
-│   └── ren_yandere.png    # 男主·偏执
+├── assets/             # 美术素材
+│   ├── bg_ruins.webp      # 废墟 / 深渊 / 梦境（滤镜复用）
+│   ├── bg_temple.webp     # 神殿 / 禁书库
+│   ├── bg_street2.webp    # 城下町街道
+│   ├── ren_base.webp      # 男主·冷漠
+│   ├── ren_smile.webp     # 男主·温柔
+│   └── ren_yandere.webp   # 男主·偏执
+│   （另有同名 .png 原始素材作为备份，游戏实际加载 .webp）
 └── README.md
 ```
 
@@ -71,7 +70,6 @@ python3 -m http.server 8000
 5. 等待几十秒后，访问 `https://<你的用户名>.github.io/fated-bonds/` 即可游玩。
 
 > 使用命令行推送示例：
->
 > ```bash
 > git init
 > git add .
@@ -80,7 +78,6 @@ python3 -m http.server 8000
 > git remote add origin https://github.com/<你的用户名>/fated-bonds.git
 > git push -u origin main
 > ```
->
 > 然后在仓库 Settings → Pages 中开启 GitHub Pages 即可。
 
 ---
@@ -115,4 +112,5 @@ python3 -m http.server 8000
 
 - 音效与 BGM 使用浏览器 Web Audio API 实时合成，**首次点击页面后**才会开始播放（浏览器自动播放策略限制）。
 - 存档保存在浏览器 localStorage，清除浏览器数据会导致存档丢失。
+- 图片采用 WebP 格式（体积比 PNG 小约 93%，加载更快），需使用现代浏览器（Chrome / Edge / Safari 均支持）。
 - 建议使用 Chrome / Edge / Safari 等现代浏览器游玩，以获得最佳体验。
