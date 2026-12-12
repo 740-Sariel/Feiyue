@@ -14,16 +14,16 @@ const STORY = {
 
   /* 背景映射（在 CSS 中通过滤镜区分氛围） */
   bg: {
-    ruins: 'assets/bg_ruins.png',
-    ruins_dark: 'assets/bg_ruins.png',
-    street: 'assets/bg_street2.png',
-    street_dark: 'assets/bg_street2.png',
-    temple: 'assets/bg_temple.png',
-    temple_dark: 'assets/bg_temple.png',
-    temple_red: 'assets/bg_temple.png',
-    abyss: 'assets/bg_ruins.png',
-    dream: 'assets/bg_temple.png',
-    moon: 'assets/bg_ruins.png'
+    ruins: 'assets/bg_ruins.webp',
+    ruins_dark: 'assets/bg_ruins.webp',
+    street: 'assets/bg_street2.webp',
+    street_dark: 'assets/bg_street2.webp',
+    temple: 'assets/bg_temple.webp',
+    temple_dark: 'assets/bg_temple.webp',
+    temple_red: 'assets/bg_temple.webp',
+    abyss: 'assets/bg_ruins.webp',
+    dream: 'assets/bg_temple.webp',
+    moon: 'assets/bg_ruins.webp'
   },
   bgFilter: {
     ruins: '',
