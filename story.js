@@ -27,15 +27,15 @@ const STORY = {
   },
   bgFilter: {
     ruins: '',
-    ruins_dark: 'brightness(0.55) contrast(1.15) saturate(0.8)',
+    ruins_dark: 'brightness(0.88) contrast(1.05) saturate(1.05)',
     street: '',
     street_dark: 'brightness(1.15) contrast(1.05) saturate(1.05)',
     temple: '',
-    temple_dark: 'brightness(0.5) contrast(1.2) saturate(0.85)',
-    temple_red: 'brightness(0.85) sepia(0.35) hue-rotate(-25deg) saturate(1.6)',
-    abyss: 'brightness(0.4) contrast(1.4) hue-rotate(-50deg) saturate(1.8)',
-    dream: 'brightness(0.7) hue-rotate(35deg) saturate(0.9) blur(0.4px)',
-    moon: 'brightness(0.8) hue-rotate(15deg) contrast(1.1)'
+    temple_dark: 'brightness(0.85) contrast(1.05) saturate(1.05)',
+    temple_red: 'brightness(0.95) sepia(0.25) hue-rotate(-20deg) saturate(1.3)',
+    abyss: 'brightness(0.82) contrast(1.12) hue-rotate(-35deg) saturate(1.35)',
+    dream: 'brightness(0.92) hue-rotate(20deg) saturate(1.05)',
+    moon: 'brightness(0.92) hue-rotate(10deg) contrast(1.05)'
   },
 
   scenes: {
