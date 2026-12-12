@@ -29,7 +29,7 @@ html, body {
 .bg {
   position: fixed; inset: 0;
   background-size: cover; background-position: center;
-  background-image: url('../assets/bg_ruins.png');
+  background-image: url('assets/bg_ruins.png');
   transition: filter 0.8s ease; z-index: 0;
 }
 .bg-overlay {
